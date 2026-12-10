@@ -1,0 +1,2 @@
+import{j as t}from"./radix-9T_yJDgP.js";import{K as s}from"./index-CGhjKGr8.js";import{r as b}from"./react-router-LcstuxMq.js";const n=b.forwardRef(({className:r,variant:o="default",...a},d)=>{const e={default:"bg-bg-card border border-border-color",outlined:"bg-transparent border-2 border-border-color",elevated:"bg-bg-card border border-border-color shadow-lg"};return t.jsx("div",{ref:d,className:s("rounded-lg p-4 transition-shadow duration-200",e[o],r),...a})});n.displayName="Card";export{n as C};
+//# sourceMappingURL=card-c1sxizxK.js.map
